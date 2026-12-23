@@ -16,6 +16,7 @@ TOOLCHAIN_VERSIONS=(
   "4.2.6"
   "5.0.2"
   "5.0.3"
+  "5.0.4"
 )
 
 # Default compiler names
